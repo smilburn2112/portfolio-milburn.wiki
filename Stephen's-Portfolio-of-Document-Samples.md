@@ -5,3 +5,5 @@ Here is my documentation.
 | col1 | col 2 | col3 |
 --- | --- | ---
 | col1 text | col2 text | col3 text |
+
+![Scenic picture of Iceland](https://raw.githubusercontent.com/smilburn2112/portfolio-milburn/05e15dd7acc5addb9389e6362fa9f09e0789153e/portfolio-placeholder.jpg)
