@@ -1,2 +1,7 @@
 # Title of my document
 ## Sub-title
+Here is my documentation.
+
+| col1 | col 2 | col3 |
+--- | --- | ---
+| col1 text | col2 text | col3 text |
