@@ -1,22 +1,21 @@
-Concept topic:
-
-
-
-## Concept
-
 ### Summary
 
-_In this section provide a brief summary of the conceptual information you plan to provide. This should allow the users to understand what they will find on this page._
+The information on this page explains the various features of Microsoft Excel. 
 
 ### Detailed Overview
 
-_In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details._
+The Microsoft Excel application can perform a wide variety of functions, such as:
 
-### Example
+* Create easy-to-use spreadsheets 
+* Use pivot tables to quickly summarize and analyze large amounts of data
+* Group & filter through data
+* Use over 300 formulas to calculate numeric data
+* Insert images and info-graphics to help visually represent data 
 
-_In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
+Microsoft Excel also includes additional features to help streamline your workflow:
 
-
+* Macros to work quickly and efficiently
+* Add-ins for interfacing with other applications
 
 Task topic:
 
